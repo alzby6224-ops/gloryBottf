@@ -1,0 +1,46 @@
+{
+  "roxxxsk777rk7": {
+    "password": "4f0ca7c598bf611a42c3d35579377c89878f28a5dcb8c5871232b0fc983c4076",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1797354809.81617
+  },
+  "sk7": {
+    "password": "pbkdf2$260000$78d31f3bb9782ec7490b44ac89fa3f18$0533cf8a3d42197eac844ebb23247449283aefe78488c07022a0a92129a89f60",
+    "credits": 30,
+    "days": 30,
+    "expires_at": 1799946828.6196072,
+    "max_squads": 4,
+    "max_clans": 4,
+    "max_sessions": 4,
+    "created": 1797354829.0126483,
+    "guilds": [
+      {
+        "guild_id": "3107983687",
+        "clan_id": "3107983687",
+        "count": 4,
+        "region": "ME",
+        "at": 1797354865.843251
+      },
+      {
+        "guild_id": "3107983687",
+        "clan_id": "3107983687",
+        "count": 4,
+        "region": "ME",
+        "at": 1797490881.7133062
+      },
+      {
+        "guild_id": "3107983687",
+        "clan_id": "3107983687",
+        "count": 4,
+        "region": "ME",
+        "at": 1797518957.9706037
+      }
+    ],
+    "is_admin": false,
+    "locked_clan": null,
+    "locked_region": "ME",
+    "disabled": false
+  }
+}
